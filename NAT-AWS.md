@@ -14,3 +14,6 @@
 | Env  | NAT-Gateway ID          | VPC Name / ID                         | NAT Type | NAT Public IP   | NAT Private IP  | Subnet ID                    | Subnet Name                             | AZ          | Route Table ID            | Route Table Name                          | Elastic IP     |
 |------|--------------------------|---------------------------------------|----------|------------------|------------------|-------------------------------|------------------------------------------|-------------|---------------------------|-------------------------------------------|----------------|
 | Prod | nat-0b0de2aa1daae3436   | exchange-prod-vpc/vpc-02a96f8f2c6bc35bf | Public   | 65.0.186.112   | 10.20.27.31   | Not Attached    | Not Attached | N/A | rtb-01a60dad1aee92dd8 | exchange-prod-pvt | 65.0.186.112|
+
+
+
