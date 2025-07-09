@@ -17,6 +17,10 @@
 
 ### partner-vpc
 
+| Env  | NAT-Gateway ID          | VPC Name / ID                         | NAT Type | NAT Public IP   | NAT Private IP  | Subnet ID                    | Subnet Name                             | AZ          | Route Table ID            | Route Table Name                          | Elastic IP     |
+|------|--------------------------|---------------------------------------|----------|------------------|------------------|-------------------------------|------------------------------------------|-------------|---------------------------|-------------------------------------------|----------------|
+| Prod | nat-04c83c3a6d306d1ee   | patner-vpc/vpc-068ac7507d31cde25 | Public   | 13.126.202.151   | 10.40.2.113   | subnet-0dcdc26b65411e3b2    | partner-private-subnet-1c | ap-south-1c | rtb-02af56d5a5f36bf8c  | partner-pvt-route | 13.126.202.151|
+
 
 
 
