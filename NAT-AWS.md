@@ -29,7 +29,13 @@
 |------|--------------------------|---------------------------------------|----------|------------------|------------------|-------------------------------|------------------------------------------|-------------|---------------------------|-------------------------------------------|----------------|
 | Prod | nat-05f5175a6933f5f6c   | valueplus-vpc-prod/vpc-045ee9c428db01dee | Public   | 13.202.186.37   | 10.21.1.133   | subnet-0dcdc26b65411e3b2    | valueplus-private-subnet-prod-1 valueplus-private-subnet-prod-2 | ap-south-1a ap-south-1b | rtb-08f6449d18066b7ff  | valueplus-private-route-table-prod | 13.202.186.37|
 
+# InCred Money Partner
 
+### partner-vpc-prod
+
+| Env  | NAT-Gateway ID          | VPC Name / ID                         | NAT Type | NAT Public IP   | NAT Private IP  | Subnet ID                    | Subnet Name                             | AZ          | Route Table ID            | Route Table Name                          | Elastic IP     |
+|------|--------------------------|---------------------------------------|----------|------------------|------------------|-------------------------------|------------------------------------------|-------------|---------------------------|-------------------------------------------|----------------|
+| Prod | nat-0e2ada55a7c95a5b8   | partner-vpc-prod/vpc-0c2eee0b7f3317d7e | Public   | 13.202.209.252   | 172.16.1.179   | subnet-06e6754703b0922da subnet-0bf68f07e15f992c0    | partner-private-subnet-prod-1 partner-private-subnet-prod-2 | ap-south-1a ap-south-1b | rtb-09b81e3f72ec27b34  | partner-private-route-table-prod | 13.202.209.252|
 
 
 
