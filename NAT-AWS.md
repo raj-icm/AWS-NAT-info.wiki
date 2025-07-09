@@ -23,7 +23,13 @@
 
 # ICVP Production
 
-### 
+### valueplus-ngw-prod
+
+| Env  | NAT-Gateway ID          | VPC Name / ID                         | NAT Type | NAT Public IP   | NAT Private IP  | Subnet ID                    | Subnet Name                             | AZ          | Route Table ID            | Route Table Name                          | Elastic IP     |
+|------|--------------------------|---------------------------------------|----------|------------------|------------------|-------------------------------|------------------------------------------|-------------|---------------------------|-------------------------------------------|----------------|
+| Prod | nat-05f5175a6933f5f6c   | valueplus-vpc-prod/vpc-045ee9c428db01dee | Public   | 13.202.186.37   | 10.21.1.133   | subnet-0dcdc26b65411e3b2    | valueplus-private-subnet-prod-1 valueplus-private-subnet-prod-2 | ap-south-1a ap-south-1b | rtb-08f6449d18066b7ff  | valueplus-private-route-table-prod | 13.202.186.37|
+
+
 
 
 
