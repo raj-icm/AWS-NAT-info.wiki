@@ -45,6 +45,18 @@
 
 # biddEasy Account:- No NAT Gateways
 
+<html><head></head><body>
+Project | What You’ll Learn
+-- | --
+🖥️ Host a website on EC2 | EC2, SSH, Apache/Nginx, security groups
+☁️ S3 Static Website | S3, hosting, permissions
+📈 Monitor EC2 with CloudWatch | Monitoring, metrics, alarms, SNS
+🔒 IAM User Roles Setup | Access control, least privilege
+🌐 Custom VPC Setup | Networking, NAT, Subnets, IGW
+🛡️ Backup EC2 to S3 | S3, EC2, cronjob/scripting
+
+</body></html>
+
 
 
 
